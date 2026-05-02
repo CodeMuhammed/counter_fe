@@ -1,0 +1,196 @@
+2026-05-01T13:38:05.393232Z  INFO fe::lsp::startup: fe-language-server starting pid=52550 ppid=None argv=["/Users/am/.cargo/bin/fe", "lsp"] cwd=/Users/am/Desktop/counter_fe binary=/Users/am/.cargo/bin/fe log_file=/Users/am/Desktop/counter_fe/.fe-lsp/52550.log version=26.1.0
+2026-05-01T13:38:05.394445Z  INFO fe::lsp::request: → request method=initialize request_id=Number(0)
+2026-05-01T13:38:05.395730Z  INFO fe_language_server::functionality::handlers: initializing language server!
+2026-05-01T13:38:05.395750Z  INFO fe::lsp::workspace: initialize params received process_id=Some(52426) client_name=Some("Visual Studio Code") client_version=Some("1.111.0") workspace_folders=["counter_fe (file:///Users/am/Desktop/counter_fe)"] root_uri=Some("file:///Users/am/Desktop/counter_fe") root_path=Some("/Users/am/Desktop/counter_fe")
+2026-05-01T13:38:05.395760Z  INFO fe::lsp::workspace: chose workspace root chosen_root=/Users/am/Desktop/counter_fe
+2026-05-01T13:38:05.396142Z  INFO fe::lsp::workspace: workspace discovery complete workspace_root=/Users/am/Desktop/counter_fe ingot_count=1 standalone_files=0 elapsed_ms=0
+2026-05-01T13:38:05.396327Z  INFO fe::lsp::request: ← response ok method=initialize request_id=Number(0) elapsed_ms=1
+2026-05-01T13:38:05.397556Z  INFO fe_language_server::functionality::handlers: language server initialized! recieved notification!
+2026-05-01T13:38:05.403630Z  INFO fe_language_server::functionality::handlers: Registered file watchers for *.fe and fe.toml
+2026-05-01T13:38:05.403701Z  INFO fe::lsp::request: → request method=textDocument/documentSymbol request_id=Number(1)
+2026-05-01T13:38:05.403802Z  INFO fe::lsp::request: → request method=textDocument/codeAction request_id=Number(2)
+2026-05-01T13:38:05.405126Z  INFO fe::lsp::request: ← response ok method=textDocument/documentSymbol request_id=Number(1) elapsed_ms=1
+2026-05-01T13:38:05.405178Z  INFO fe::lsp::request: ← response ok method=textDocument/codeAction request_id=Number(2) elapsed_ms=1
+2026-05-01T13:38:05.406171Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(3)
+2026-05-01T13:38:05.524077Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(3) elapsed_ms=117
+2026-05-01T13:38:05.603686Z  INFO fe::lsp::request: → request method=textDocument/foldingRange request_id=Number(4)
+2026-05-01T13:38:05.603880Z  INFO fe::lsp::request: ← response ok method=textDocument/foldingRange request_id=Number(4) elapsed_ms=0
+2026-05-01T13:38:05.653069Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(5)
+2026-05-01T13:38:05.655715Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(5) elapsed_ms=2
+2026-05-01T13:38:05.700863Z  INFO fe::lsp::request: → request method=textDocument/documentSymbol request_id=Number(6)
+2026-05-01T13:38:05.701042Z  INFO fe::lsp::request: ← response ok method=textDocument/documentSymbol request_id=Number(6) elapsed_ms=0
+2026-05-01T13:38:05.780708Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(7)
+2026-05-01T13:38:05.780902Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(7) elapsed_ms=0
+2026-05-01T13:38:05.854411Z  INFO fe::lsp::request: → request method=textDocument/semanticTokens/full request_id=Number(8)
+2026-05-01T13:38:05.859265Z  INFO fe::lsp::request: ← response ok method=textDocument/semanticTokens/full request_id=Number(8) elapsed_ms=4
+2026-05-01T13:38:06.800637Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(9)
+2026-05-01T13:38:06.800821Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(9) elapsed_ms=0
+2026-05-01T13:38:06.989172Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(10)
+2026-05-01T13:38:06.990322Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(10) elapsed_ms=1
+2026-05-01T13:38:11.174963Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(11)
+2026-05-01T13:38:11.175212Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(11) elapsed_ms=0
+2026-05-01T13:38:30.807433Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(12)
+2026-05-01T13:38:30.808390Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(12) elapsed_ms=0
+2026-05-01T13:38:31.024840Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(13)
+2026-05-01T13:38:31.025848Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(13) elapsed_ms=1
+2026-05-01T13:38:31.836731Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(14)
+2026-05-01T13:38:31.836933Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(14) elapsed_ms=0
+2026-05-01T13:38:31.901985Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(15)
+2026-05-01T13:38:31.902153Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(15) elapsed_ms=0
+2026-05-01T13:38:32.676928Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(16)
+2026-05-01T13:38:32.677106Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(16) elapsed_ms=0
+2026-05-01T13:38:33.093706Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(17)
+2026-05-01T13:38:33.093942Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(17) elapsed_ms=0
+2026-05-01T13:38:33.443514Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(18)
+2026-05-01T13:38:33.443767Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(18) elapsed_ms=0
+2026-05-01T13:39:16.561792Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(19)
+2026-05-01T13:39:16.563650Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(19) elapsed_ms=1
+2026-05-01T13:44:43.628758Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(20)
+2026-05-01T13:44:43.630061Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(20) elapsed_ms=1
+2026-05-01T13:44:47.781876Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(21)
+2026-05-01T13:44:47.782395Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(21) elapsed_ms=0
+2026-05-01T13:44:55.326824Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(22)
+2026-05-01T13:44:55.327306Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(22) elapsed_ms=0
+2026-05-01T14:02:32.679554Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(23)
+2026-05-01T14:02:32.681343Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(23) elapsed_ms=1
+2026-05-01T14:02:34.129564Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(24)
+2026-05-01T14:02:34.130133Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(24) elapsed_ms=0
+2026-05-01T14:02:34.161047Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(25)
+2026-05-01T14:02:34.161355Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(25) elapsed_ms=0
+2026-05-01T14:02:34.195274Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(26)
+2026-05-01T14:02:34.195612Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(26) elapsed_ms=0
+2026-05-01T14:02:34.229205Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(27)
+2026-05-01T14:02:34.229463Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(27) elapsed_ms=0
+2026-05-01T14:02:34.291781Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(28)
+2026-05-01T14:02:34.292089Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(28) elapsed_ms=0
+2026-05-01T14:02:34.685966Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(29)
+2026-05-01T14:02:34.686123Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(29) elapsed_ms=0
+2026-05-01T14:26:16.255481Z  INFO fe::lsp::request: → request method=textDocument/hover request_id=Number(30)
+2026-05-01T14:26:16.256681Z  INFO fe::lsp::request: ← response ok method=textDocument/hover request_id=Number(30) elapsed_ms=1
+2026-05-01T14:26:19.254828Z  INFO fe::lsp::request: → request method=textDocument/hover request_id=Number(31)
+2026-05-01T14:26:19.264229Z  INFO fe::lsp::request: ← response ok method=textDocument/hover request_id=Number(31) elapsed_ms=9
+2026-05-01T14:26:20.070862Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(32)
+2026-05-01T14:26:20.071113Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(32) elapsed_ms=0
+2026-05-01T14:26:20.262833Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(33)
+2026-05-01T14:26:20.263107Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(33) elapsed_ms=0
+2026-05-01T14:26:20.429365Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(34)
+2026-05-01T14:26:20.429622Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(34) elapsed_ms=0
+2026-05-01T14:26:21.822380Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(35)
+2026-05-01T14:26:21.822760Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(35) elapsed_ms=0
+2026-05-01T14:26:21.960502Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(36)
+2026-05-01T14:26:21.960795Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(36) elapsed_ms=0
+2026-05-01T14:26:22.021200Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(37)
+2026-05-01T14:26:22.021501Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(37) elapsed_ms=0
+2026-05-01T14:26:22.330377Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(38)
+2026-05-01T14:26:22.330699Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(38) elapsed_ms=0
+2026-05-01T14:26:22.369878Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(39)
+2026-05-01T14:26:22.370113Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(39) elapsed_ms=0
+2026-05-01T14:26:22.476413Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(40)
+2026-05-01T14:26:22.476694Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(40) elapsed_ms=0
+2026-05-01T14:26:22.553262Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(41)
+2026-05-01T14:26:22.553486Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(41) elapsed_ms=0
+2026-05-01T14:26:22.627983Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(42)
+2026-05-01T14:26:22.628217Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(42) elapsed_ms=0
+2026-05-01T14:26:22.728807Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(43)
+2026-05-01T14:26:22.729062Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(43) elapsed_ms=0
+2026-05-01T14:26:22.778893Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(44)
+2026-05-01T14:26:22.779241Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(44) elapsed_ms=0
+2026-05-01T14:26:22.854563Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(45)
+2026-05-01T14:26:22.854812Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(45) elapsed_ms=0
+2026-05-01T14:26:23.078223Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(46)
+2026-05-01T14:26:23.078458Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(46) elapsed_ms=0
+2026-05-01T14:26:23.195273Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(47)
+2026-05-01T14:26:23.195570Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(47) elapsed_ms=0
+2026-05-01T14:26:23.242598Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(48)
+2026-05-01T14:26:23.242873Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(48) elapsed_ms=0
+2026-05-01T14:26:23.270605Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(49)
+2026-05-01T14:26:23.270866Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(49) elapsed_ms=0
+2026-05-01T14:26:25.675754Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(50)
+2026-05-01T14:26:25.675992Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(50) elapsed_ms=0
+2026-05-01T14:26:26.061283Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(51)
+2026-05-01T14:26:26.061606Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(51) elapsed_ms=0
+2026-05-01T14:26:26.103409Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(52)
+2026-05-01T14:26:26.103747Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(52) elapsed_ms=0
+2026-05-01T14:26:26.137142Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(53)
+2026-05-01T14:26:26.137389Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(53) elapsed_ms=0
+2026-05-01T14:26:26.237837Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(54)
+2026-05-01T14:26:26.238167Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(54) elapsed_ms=0
+2026-05-01T14:26:28.893354Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(55)
+2026-05-01T14:26:28.893501Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(55) elapsed_ms=0
+2026-05-01T14:26:28.928236Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(56)
+2026-05-01T14:26:28.928389Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(56) elapsed_ms=0
+2026-05-01T14:26:29.543686Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(57)
+2026-05-01T14:26:29.543836Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(57) elapsed_ms=0
+2026-05-01T14:26:29.971474Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(58)
+2026-05-01T14:26:29.971735Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(58) elapsed_ms=0
+2026-05-01T14:26:30.066913Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(59)
+2026-05-01T14:26:30.067187Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(59) elapsed_ms=0
+2026-05-01T14:26:30.718511Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(60)
+2026-05-01T14:26:30.718760Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(60) elapsed_ms=0
+2026-05-01T14:26:30.753425Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(61)
+2026-05-01T14:26:30.753702Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(61) elapsed_ms=0
+2026-05-01T14:26:30.795286Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(62)
+2026-05-01T14:26:30.795555Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(62) elapsed_ms=0
+2026-05-01T14:26:30.877981Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(63)
+2026-05-01T14:26:30.878199Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(63) elapsed_ms=0
+2026-05-01T14:26:31.452833Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(64)
+2026-05-01T14:26:31.453061Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(64) elapsed_ms=0
+2026-05-01T14:26:33.669547Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(65)
+2026-05-01T14:26:33.669797Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(65) elapsed_ms=0
+2026-05-01T14:26:33.808935Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(66)
+2026-05-01T14:26:33.809160Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(66) elapsed_ms=0
+2026-05-01T14:26:35.019594Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(67)
+2026-05-01T14:26:35.020614Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(67) elapsed_ms=1
+2026-05-01T14:26:36.369153Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(68)
+2026-05-01T14:26:36.369314Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(68) elapsed_ms=0
+2026-05-01T14:26:36.902359Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(69)
+2026-05-01T14:26:36.902550Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(69) elapsed_ms=0
+2026-05-01T14:26:38.461430Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(70)
+2026-05-01T14:26:38.461703Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(70) elapsed_ms=0
+2026-05-01T14:26:41.611164Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(71)
+2026-05-01T14:26:41.611418Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(71) elapsed_ms=0
+2026-05-01T14:26:41.660978Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(72)
+2026-05-01T14:26:41.661134Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(72) elapsed_ms=0
+2026-05-01T14:26:41.709708Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(73)
+2026-05-01T14:26:41.709863Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(73) elapsed_ms=0
+2026-05-01T14:26:45.418530Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(74)
+2026-05-01T14:26:45.419586Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(74) elapsed_ms=1
+2026-05-01T14:26:45.503927Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(75)
+2026-05-01T14:26:45.504172Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(75) elapsed_ms=0
+2026-05-01T14:26:52.944207Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(76)
+2026-05-01T14:26:52.944366Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(76) elapsed_ms=0
+2026-05-01T14:26:52.994198Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(77)
+2026-05-01T14:26:52.994505Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(77) elapsed_ms=0
+2026-05-01T14:26:53.035207Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(78)
+2026-05-01T14:26:53.035451Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(78) elapsed_ms=0
+2026-05-01T14:26:53.352153Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(79)
+2026-05-01T14:26:53.352400Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(79) elapsed_ms=0
+2026-05-01T14:26:53.403199Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(80)
+2026-05-01T14:26:53.403456Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(80) elapsed_ms=0
+2026-05-01T14:26:57.401825Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(81)
+2026-05-01T14:26:57.402059Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(81) elapsed_ms=0
+2026-05-01T14:26:57.444465Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(82)
+2026-05-01T14:26:57.444780Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(82) elapsed_ms=0
+2026-05-01T14:26:59.802523Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(83)
+2026-05-01T14:26:59.802776Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(83) elapsed_ms=0
+2026-05-01T14:27:00.552573Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(84)
+2026-05-01T14:27:00.552804Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(84) elapsed_ms=0
+2026-05-01T14:27:01.501983Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(85)
+2026-05-01T14:27:01.502249Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(85) elapsed_ms=0
+2026-05-01T14:27:03.177857Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(86)
+2026-05-01T14:27:03.178094Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(86) elapsed_ms=0
+2026-05-01T14:27:03.435286Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(87)
+2026-05-01T14:27:03.435447Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(87) elapsed_ms=0
+2026-05-01T14:27:04.502550Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(88)
+2026-05-01T14:27:04.502800Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(88) elapsed_ms=0
+2026-05-01T14:27:05.865549Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(89)
+2026-05-01T14:27:05.865849Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(89) elapsed_ms=0
+2026-05-01T14:27:06.243583Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(90)
+2026-05-01T14:27:06.243752Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(90) elapsed_ms=0
+2026-05-01T15:39:00.955176Z  INFO fe::lsp::request: → request method=textDocument/hover request_id=Number(91)
+2026-05-01T15:39:00.957188Z  INFO fe::lsp::request: ← response ok method=textDocument/hover request_id=Number(91) elapsed_ms=2
+2026-05-01T15:39:20.582979Z  INFO fe::lsp::request: → request method=shutdown request_id=Number(92)
+2026-05-01T15:39:20.583165Z  INFO fe_language_server::functionality::handlers: received shutdown request
+2026-05-01T15:39:20.583232Z  INFO fe::lsp::request: ← response ok method=shutdown request_id=Number(92) elapsed_ms=0
+2026-05-01T15:39:20.583666Z  INFO fe_language_server::functionality::handlers: shutting down language server
+2026-05-01T15:39:20.583832Z  INFO fe_language_server: Server finished successfully

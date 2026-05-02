@@ -1,0 +1,36 @@
+2026-05-01T15:52:45.125560Z  INFO fe::lsp::startup: fe-language-server starting pid=6044 ppid=None argv=["/Users/am/.cargo/bin/fe", "lsp"] cwd=/Users/am/Desktop/counter_fe binary=/Users/am/.cargo/bin/fe log_file=/Users/am/Desktop/counter_fe/.fe-lsp/6044.log version=26.1.0
+2026-05-01T15:52:45.126649Z  INFO fe::lsp::request: → request method=initialize request_id=Number(0)
+2026-05-01T15:52:45.127714Z  INFO fe_language_server::functionality::handlers: initializing language server!
+2026-05-01T15:52:45.127732Z  INFO fe::lsp::workspace: initialize params received process_id=Some(6039) client_name=Some("Visual Studio Code") client_version=Some("1.111.0") workspace_folders=["counter_fe (file:///Users/am/Desktop/counter_fe)"] root_uri=Some("file:///Users/am/Desktop/counter_fe") root_path=Some("/Users/am/Desktop/counter_fe")
+2026-05-01T15:52:45.127743Z  INFO fe::lsp::workspace: chose workspace root chosen_root=/Users/am/Desktop/counter_fe
+2026-05-01T15:52:45.128085Z  INFO fe::lsp::workspace: workspace discovery complete workspace_root=/Users/am/Desktop/counter_fe ingot_count=1 standalone_files=0 elapsed_ms=0
+2026-05-01T15:52:45.128246Z  INFO fe::lsp::request: ← response ok method=initialize request_id=Number(0) elapsed_ms=1
+2026-05-01T15:52:45.129543Z  INFO fe_language_server::functionality::handlers: language server initialized! recieved notification!
+2026-05-01T15:52:45.134732Z  INFO fe::lsp::request: → request method=textDocument/documentSymbol request_id=Number(1)
+2026-05-01T15:52:45.134875Z  INFO fe::lsp::request: → request method=textDocument/codeAction request_id=Number(2)
+2026-05-01T15:52:45.135164Z  INFO fe_language_server::functionality::handlers: Registered file watchers for *.fe and fe.toml
+2026-05-01T15:52:45.135534Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(3)
+2026-05-01T15:52:45.136645Z  INFO fe::lsp::request: ← response ok method=textDocument/documentSymbol request_id=Number(1) elapsed_ms=1
+2026-05-01T15:52:45.136697Z  INFO fe::lsp::request: ← response ok method=textDocument/codeAction request_id=Number(2) elapsed_ms=1
+2026-05-01T15:52:45.238058Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(3) elapsed_ms=102
+2026-05-01T15:52:45.335839Z  INFO fe::lsp::request: → request method=textDocument/foldingRange request_id=Number(4)
+2026-05-01T15:52:45.336049Z  INFO fe::lsp::request: ← response ok method=textDocument/foldingRange request_id=Number(4) elapsed_ms=0
+2026-05-01T15:52:45.408668Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(5)
+2026-05-01T15:52:45.409384Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(5) elapsed_ms=0
+2026-05-01T15:52:45.433415Z  INFO fe::lsp::request: → request method=textDocument/documentSymbol request_id=Number(6)
+2026-05-01T15:52:45.433673Z  INFO fe::lsp::request: ← response ok method=textDocument/documentSymbol request_id=Number(6) elapsed_ms=0
+2026-05-01T15:52:45.434928Z  INFO fe::lsp::request: → request method=textDocument/semanticTokens/full request_id=Number(7)
+2026-05-01T15:52:45.438704Z  INFO fe::lsp::request: ← response ok method=textDocument/semanticTokens/full request_id=Number(7) elapsed_ms=3
+2026-05-01T15:52:45.516757Z  INFO fe::lsp::request: → request method=textDocument/inlayHint request_id=Number(8)
+2026-05-01T15:52:45.516934Z  INFO fe::lsp::request: ← response ok method=textDocument/inlayHint request_id=Number(8) elapsed_ms=0
+2026-05-01T15:52:52.011491Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(9)
+2026-05-01T15:52:52.013297Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(9) elapsed_ms=1
+2026-05-01T15:53:02.522103Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(10)
+2026-05-01T15:53:02.523164Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(10) elapsed_ms=1
+2026-05-01T15:53:05.039095Z  INFO fe::lsp::request: → request method=textDocument/codeLens request_id=Number(11)
+2026-05-01T15:53:05.040122Z  INFO fe::lsp::request: ← response ok method=textDocument/codeLens request_id=Number(11) elapsed_ms=1
+2026-05-01T15:53:08.312985Z  INFO fe::lsp::request: → request method=shutdown request_id=Number(12)
+2026-05-01T15:53:08.313060Z  INFO fe_language_server::functionality::handlers: received shutdown request
+2026-05-01T15:53:08.313077Z  INFO fe::lsp::request: ← response ok method=shutdown request_id=Number(12) elapsed_ms=0
+2026-05-01T15:53:08.313355Z  INFO fe_language_server::functionality::handlers: shutting down language server
+2026-05-01T15:53:08.313410Z  INFO fe_language_server: Server finished successfully
